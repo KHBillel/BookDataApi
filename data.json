@@ -1,0 +1,602 @@
+[
+    {
+        "id": "book-001",
+        "title": "Shoreline Echoes",
+        "description": "A coastal coming-of-age novel about memory, family, and the tides that shape us.",
+        "coverUrl": "https://example.com/covers/shoreline-echoes.jpg",
+        "authors": [
+            {
+                "id": "author-001",
+                "fullname": "Marina Blake",
+                "email": "marina.blake@example.com"
+            }
+        ],
+        "type": {
+            "id": "type-01",
+            "name": "Fiction"
+        },
+        "isbn": 9780143123456,
+        "publishedOn": "2014-06-03T00:00:00.000Z"
+    },
+    {
+        "id": "book-002",
+        "title": "Quantum Orchard",
+        "description": "Speculative science fiction exploring entangled lives across parallel worlds.",
+        "coverUrl": "https://example.com/covers/quantum-orchard.jpg",
+        "authors": [
+            {
+                "id": "author-002",
+                "fullname": "Devon Hart",
+                "email": "devon.hart@example.com"
+            }
+        ],
+        "type": {
+            "id": "type-02",
+            "name": "Science Fiction"
+        },
+        "isbn": 9780262038003,
+        "publishedOn": "2019-09-11T00:00:00.000Z"
+    },
+    {
+        "id": "book-003",
+        "title": "Rust & Rhapsody",
+        "description": "A historical novel following two musicians through a city in flux.",
+        "coverUrl": "https://example.com/covers/rust-rhapsody.jpg",
+        "authors": [
+            {
+                "id": "author-003",
+                "fullname": "Elena Suarez",
+                "email": "elena.suarez@example.com"
+            }
+        ],
+        "type": {
+            "id": "type-03",
+            "name": "Historical"
+        },
+        "isbn": 9780307277671,
+        "publishedOn": "2007-02-20T00:00:00.000Z"
+    },
+    {
+        "id": "book-004",
+        "title": "Practical Kubernetes Patterns",
+        "description": "Hands-on patterns and best practices for building resilient Kubernetes apps.",
+        "coverUrl": "https://example.com/covers/practical-k8s-patterns.jpg",
+        "authors": [
+            {
+                "id": "author-004",
+                "fullname": "Amit Desai",
+                "email": "amit.desai@example.com"
+            },
+            {
+                "id": "author-005",
+                "fullname": "Grace Lin",
+                "email": "grace.lin@example.com"
+            }
+        ],
+        "type": {
+            "id": "type-04",
+            "name": "Computing"
+        },
+        "isbn": 9781492050282,
+        "publishedOn": "2021-03-15T00:00:00.000Z"
+    },
+    {
+        "id": "book-005",
+        "title": "The Last Archivist",
+        "description": "A near-future thriller about preserving truth in an age of erasure.",
+        "coverUrl": "https://example.com/covers/last-archivist.jpg",
+        "authors": [
+            {
+                "id": "author-006",
+                "fullname": "Noah Reed",
+                "email": "noah.reed@example.com"
+            }
+        ],
+        "type": {
+            "id": "type-05",
+            "name": "Thriller"
+        },
+        "isbn": 9780451499850,
+        "publishedOn": "2016-11-01T00:00:00.000Z"
+    },
+    {
+        "id": "book-006",
+        "title": "Maps of Forgotten Things",
+        "description": "Interlinked short stories mapping loss, return, and the small miracles between.",
+        "coverUrl": "https://example.com/covers/maps-forgotten.jpg",
+        "authors": [
+            {
+                "id": "author-007",
+                "fullname": "Riya Kaur",
+                "email": "riya.kaur@example.com"
+            }
+        ],
+        "type": {
+            "id": "type-01",
+            "name": "Fiction"
+        },
+        "isbn": 9781594634024,
+        "publishedOn": "2011-05-17T00:00:00.000Z"
+    },
+    {
+        "id": "book-007",
+        "title": "Bright Code, Dark Corners",
+        "description": "An engineer's memoir about startup culture, mistakes, and the code that mattered.",
+        "coverUrl": "https://example.com/covers/bright-code.jpg",
+        "authors": [
+            {
+                "id": "author-008",
+                "fullname": "Liam O'Connor",
+                "email": "liam.oconnor@example.com"
+            }
+        ],
+        "type": {
+            "id": "type-04",
+            "name": "Computing"
+        },
+        "isbn": 9780134757599,
+        "publishedOn": "2018-08-28T00:00:00.000Z"
+    },
+    {
+        "id": "book-008",
+        "title": "The Botanist's Guide to Midnight",
+        "description": "A whimsical fantasy where plants remember and whisper secrets at night.",
+        "coverUrl": "https://example.com/covers/botanist-midnight.jpg",
+        "authors": [
+            {
+                "id": "author-009",
+                "fullname": "Sofia Moretti",
+                "email": "sofia.moretti@example.com"
+            }
+        ],
+        "type": {
+            "id": "type-06",
+            "name": "Fantasy"
+        },
+        "isbn": 9781250204200,
+        "publishedOn": "2020-10-06T00:00:00.000Z"
+    },
+    {
+        "id": "book-009",
+        "title": "Algorithms of Everyday Life",
+        "description": "An accessible guide showing how algorithmic thinking applies to daily problems.",
+        "coverUrl": "https://example.com/covers/algorithms-everyday.jpg",
+        "authors": [
+            {
+                "id": "author-010",
+                "fullname": "Chen Wei",
+                "email": "chen.wei@example.com"
+            }
+        ],
+        "type": {
+            "id": "type-04",
+            "name": "Computing"
+        },
+        "isbn": 9780262538473,
+        "publishedOn": "2017-01-10T00:00:00.000Z"
+    },
+    {
+        "id": "book-010",
+        "title": "A Short History of Quiet Revolutions",
+        "description": "Essays tracing subtle cultural shifts that reshaped societies over decades.",
+        "coverUrl": "https://example.com/covers/quiet-revolutions.jpg",
+        "authors": [
+            {
+                "id": "author-011",
+                "fullname": "Margaret Kline",
+                "email": "margaret.kline@example.com"
+            }
+        ],
+        "type": {
+            "id": "type-07",
+            "name": "Non-Fiction"
+        },
+        "isbn": 9780674970891,
+        "publishedOn": "2012-04-22T00:00:00.000Z"
+    },
+    {
+        "id": "book-011",
+        "title": "The Paper Crane Directive",
+        "description": "A spy novel centered on an unlikely intelligence trail and childhood origami.",
+        "coverUrl": "https://example.com/covers/paper-crane.jpg",
+        "authors": [
+            {
+                "id": "author-012",
+                "fullname": "Hiro Tanaka",
+                "email": "hiro.tanaka@example.com"
+            }
+        ],
+        "type": {
+            "id": "type-05",
+            "name": "Thriller"
+        },
+        "isbn": 9780307949486,
+        "publishedOn": "2015-07-07T00:00:00.000Z"
+    },
+    {
+        "id": "book-012",
+        "title": "Recipes for Slow Afternoons",
+        "description": "A cookbook blending simple comfort food with stories to accompany each recipe.",
+        "coverUrl": "https://example.com/covers/recipes-slow.jpg",
+        "authors": [
+            {
+                "id": "author-013",
+                "fullname": "Imani Brooks",
+                "email": "imani.brooks@example.com"
+            }
+        ],
+        "type": {
+            "id": "type-08",
+            "name": "Cooking"
+        },
+        "isbn": 9781607745663,
+        "publishedOn": "2013-11-05T00:00:00.000Z"
+    },
+    {
+        "id": "book-013",
+        "title": "The Geometry of Being",
+        "description": "Philosophical reflections that link shapes, stories, and human perception.",
+        "coverUrl": "https://example.com/covers/geometry-being.jpg",
+        "authors": [
+            {
+                "id": "author-014",
+                "fullname": "Omar El-Amin",
+                "email": "omar.elamin@example.com"
+            }
+        ],
+        "type": {
+            "id": "type-07",
+            "name": "Non-Fiction"
+        },
+        "isbn": 9780198806789,
+        "publishedOn": "2005-02-14T00:00:00.000Z"
+    },
+    {
+        "id": "book-014",
+        "title": "Starlit Menagerie",
+        "description": "A middle-grade fantasy where constellations come to life as creatures.",
+        "coverUrl": "https://example.com/covers/starlit-menagerie.jpg",
+        "authors": [
+            {
+                "id": "author-015",
+                "fullname": "Harper Jones",
+                "email": "harper.jones@example.com"
+            }
+        ],
+        "type": {
+            "id": "type-09",
+            "name": "Children's"
+        },
+        "isbn": 9781338116660,
+        "publishedOn": "2022-08-23T00:00:00.000Z"
+    },
+    {
+        "id": "book-015",
+        "title": "When Rivers Remember",
+        "description": "A lyrical novel about migration, home, and how landscapes hold stories.",
+        "coverUrl": "https://example.com/covers/rivers-remember.jpg",
+        "authors": [
+            {
+                "id": "author-001",
+                "fullname": "Marina Blake",
+                "email": "marina.blake@example.com"
+            }
+        ],
+        "type": {
+            "id": "type-01",
+            "name": "Fiction"
+        },
+        "isbn": 9780143126594,
+        "publishedOn": "2010-12-01T00:00:00.000Z"
+    },
+    {
+        "id": "book-016",
+        "title": "Giant Steps to Small Habits",
+        "description": "A practical self-help guide focusing on scalable habit formation.",
+        "coverUrl": "https://example.com/covers/giant-steps.jpg",
+        "authors": [
+            {
+                "id": "author-016",
+                "fullname": "Priya Nair",
+                "email": "priya.nair@example.com"
+            }
+        ],
+        "type": {
+            "id": "type-10",
+            "name": "Self-Help"
+        },
+        "isbn": 9780143127744,
+        "publishedOn": "2018-01-16T00:00:00.000Z"
+    },
+    {
+        "id": "book-017",
+        "title": "The Clockmaker's Daughter",
+        "description": "A mystery woven into the life of a family of artisans and their town's secrets.",
+        "coverUrl": "https://example.com/covers/clockmakers-daughter.jpg",
+        "authors": [
+            {
+                "id": "author-017",
+                "fullname": "Evelyn Park",
+                "email": "evelyn.park@example.com"
+            }
+        ],
+        "type": {
+            "id": "type-05",
+            "name": "Thriller"
+        },
+        "isbn": 9780385545969,
+        "publishedOn": "2017-06-30T00:00:00.000Z"
+    },
+    {
+        "id": "book-018",
+        "title": "Machine Learning for Curious Minds",
+        "description": "An introductory exploration of ML concepts with intuitive examples.",
+        "coverUrl": "https://example.com/covers/ml-curious-minds.jpg",
+        "authors": [
+            {
+                "id": "author-010",
+                "fullname": "Chen Wei",
+                "email": "chen.wei@example.com"
+            },
+            {
+                "id": "author-004",
+                "fullname": "Amit Desai",
+                "email": "amit.desai@example.com"
+            }
+        ],
+        "type": {
+            "id": "type-04",
+            "name": "Computing"
+        },
+        "isbn": 9781492032649,
+        "publishedOn": "2016-10-04T00:00:00.000Z"
+    },
+    {
+        "id": "book-019",
+        "title": "Lakeside Promises",
+        "description": "A tender romantic story about second chances and the rhythms of small-town life.",
+        "coverUrl": "https://example.com/covers/lakeside-promises.jpg",
+        "authors": [
+            {
+                "id": "author-018",
+                "fullname": "Noelle Hunter",
+                "email": "noelle.hunter@example.com"
+            }
+        ],
+        "type": {
+            "id": "type-11",
+            "name": "Romance"
+        },
+        "isbn": 9780553579901,
+        "publishedOn": "2013-02-12T00:00:00.000Z"
+    },
+    {
+        "id": "book-020",
+        "title": "Microhistories of Everyday Objects",
+        "description": "Short investigations into the surprising history behind common items.",
+        "coverUrl": "https://example.com/covers/microhistories.jpg",
+        "authors": [
+            {
+                "id": "author-011",
+                "fullname": "Margaret Kline",
+                "email": "margaret.kline@example.com"
+            }
+        ],
+        "type": {
+            "id": "type-07",
+            "name": "Non-Fiction"
+        },
+        "isbn": 9780670018703,
+        "publishedOn": "2009-09-09T00:00:00.000Z"
+    },
+    {
+        "id": "book-021",
+        "title": "The Long Way to Winter",
+        "description": "A literary journey about endurance, friendship, and the long roads home.",
+        "coverUrl": "https://example.com/covers/long-way-winter.jpg",
+        "authors": [
+            {
+                "id": "author-003",
+                "fullname": "Elena Suarez",
+                "email": "elena.suarez@example.com"
+            }
+        ],
+        "type": {
+            "id": "type-01",
+            "name": "Fiction"
+        },
+        "isbn": 9780375714832,
+        "publishedOn": "2002-03-12T00:00:00.000Z"
+    },
+    {
+        "id": "book-022",
+        "title": "Under Neon Skies",
+        "description": "Cyberpunk noir at the edge of a metropolis where memory is a commodity.",
+        "coverUrl": "https://example.com/covers/under-neon-skies.jpg",
+        "authors": [
+            {
+                "id": "author-002",
+                "fullname": "Devon Hart",
+                "email": "devon.hart@example.com"
+            }
+        ],
+        "type": {
+            "id": "type-02",
+            "name": "Science Fiction"
+        },
+        "isbn": 9781984822185,
+        "publishedOn": "2020-05-19T00:00:00.000Z"
+    },
+    {
+        "id": "book-023",
+        "title": "The Silk Road Baker",
+        "description": "A culinary travelogue following recipes and the stories of people along an ancient route.",
+        "coverUrl": "https://example.com/covers/silk-road-baker.jpg",
+        "authors": [
+            {
+                "id": "author-013",
+                "fullname": "Imani Brooks",
+                "email": "imani.brooks@example.com"
+            }
+        ],
+        "type": {
+            "id": "type-08",
+            "name": "Cooking"
+        },
+        "isbn": 9781594634727,
+        "publishedOn": "2015-10-02T00:00:00.000Z"
+    },
+    {
+        "id": "book-024",
+        "title": "Echoes of the Iron Forest",
+        "description": "High fantasy with political intrigue, warring houses, and hidden old magics.",
+        "coverUrl": "https://example.com/covers/iron-forest.jpg",
+        "authors": [
+            {
+                "id": "author-009",
+                "fullname": "Sofia Moretti",
+                "email": "sofia.moretti@example.com"
+            },
+            {
+                "id": "author-015",
+                "fullname": "Harper Jones",
+                "email": "harper.jones@example.com"
+            }
+        ],
+        "type": {
+            "id": "type-06",
+            "name": "Fantasy"
+        },
+        "isbn": 9780765396066,
+        "publishedOn": "2011-09-13T00:00:00.000Z"
+    },
+    {
+        "id": "book-025",
+        "title": "Signals and Silence",
+        "description": "A memoir of a deaf engineer navigating tech, family, and identity.",
+        "coverUrl": "https://example.com/covers/signals-silence.jpg",
+        "authors": [
+            {
+                "id": "author-005",
+                "fullname": "Grace Lin",
+                "email": "grace.lin@example.com"
+            }
+        ],
+        "type": {
+            "id": "type-07",
+            "name": "Non-Fiction"
+        },
+        "isbn": 9781982137483,
+        "publishedOn": "2019-01-21T00:00:00.000Z"
+    },
+    {
+        "id": "book-026",
+        "title": "Midnight at the Observatory",
+        "description": "Mystery and wonder collide when an old observatory reveals more than stars.",
+        "coverUrl": "https://example.com/covers/midnight-observatory.jpg",
+        "authors": [
+            {
+                "id": "author-012",
+                "fullname": "Hiro Tanaka",
+                "email": "hiro.tanaka@example.com"
+            },
+            {
+                "id": "author-017",
+                "fullname": "Evelyn Park",
+                "email": "evelyn.park@example.com"
+            }
+        ],
+        "type": {
+            "id": "type-05",
+            "name": "Thriller"
+        },
+        "isbn": 9780316420257,
+        "publishedOn": "2014-04-14T00:00:00.000Z"
+    },
+    {
+        "id": "book-027",
+        "title": "Tiny Atlas of Quiet Places",
+        "description": "A photographic and essay collection celebrating overlooked calm spots.",
+        "coverUrl": "https://example.com/covers/tiny-atlas.jpg",
+        "authors": [
+            {
+                "id": "author-014",
+                "fullname": "Omar El-Amin",
+                "email": "omar.elamin@example.com"
+            }
+        ],
+        "type": {
+            "id": "type-07",
+            "name": "Non-Fiction"
+        },
+        "isbn": 9781590178000,
+        "publishedOn": "2008-07-10T00:00:00.000Z"
+    },
+    {
+        "id": "book-028",
+        "title": "The Inventor's Daughter",
+        "description": "A tender family drama about creation, loss, and the inventions left behind.",
+        "coverUrl": "https://example.com/covers/inventors-daughter.jpg",
+        "authors": [
+            {
+                "id": "author-006",
+                "fullname": "Noah Reed",
+                "email": "noah.reed@example.com"
+            }
+        ],
+        "type": {
+            "id": "type-03",
+            "name": "Historical"
+        },
+        "isbn": 9780143122202,
+        "publishedOn": "2011-03-03T00:00:00.000Z"
+    },
+    {
+        "id": "book-029",
+        "title": "Silent Protocols",
+        "description": "A technical thriller about data, privacy, and the cost of silent agreements.",
+        "coverUrl": "https://example.com/covers/silent-protocols.jpg",
+        "authors": [
+            {
+                "id": "author-008",
+                "fullname": "Liam O'Connor",
+                "email": "liam.oconnor@example.com"
+            },
+            {
+                "id": "author-010",
+                "fullname": "Chen Wei",
+                "email": "chen.wei@example.com"
+            }
+        ],
+        "type": {
+            "id": "type-05",
+            "name": "Thriller"
+        },
+        "isbn": 9780593498103,
+        "publishedOn": "2023-02-28T00:00:00.000Z"
+    },
+    {
+        "id": "book-030",
+        "title": "A Garden of Numbers",
+        "description": "Poems and short pieces linking mathematics and nature in everyday observation.",
+        "coverUrl": "https://example.com/covers/garden-numbers.jpg",
+        "authors": [
+            {
+                "id": "author-014",
+                "fullname": "Omar El-Amin",
+                "email": "omar.elamin@example.com"
+            },
+            {
+                "id": "author-001",
+                "fullname": "Marina Blake",
+                "email": "marina.blake@example.com"
+            }
+        ],
+        "type": {
+            "id": "type-01",
+            "name": "Fiction"
+        },
+        "isbn": 9780525555406,
+        "publishedOn": "2003-12-05T00:00:00.000Z"
+    }
+]
