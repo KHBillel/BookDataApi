@@ -3,7 +3,7 @@
         "id": "book-001",
         "title": "Shoreline Echoes",
         "description": "A coastal coming-of-age novel about memory, family, and the tides that shape us.",
-        "coverUrl": "https://example.com/covers/shoreline-echoes.jpg",
+        "coverUrl": "https://m.media-amazon.com/images/I/51qbxF6PcXL._UX358_FMwebp_QL85_.jpg",
         "authors": [
             {
                 "id": "author-001",
@@ -22,7 +22,7 @@
         "id": "book-002",
         "title": "Quantum Orchard",
         "description": "Speculative science fiction exploring entangled lives across parallel worlds.",
-        "coverUrl": "https://example.com/covers/quantum-orchard.jpg",
+        "coverUrl": "https://m.media-amazon.com/images/I/5139Y7NHBEL._SY466_.jpg",
         "authors": [
             {
                 "id": "author-002",
@@ -41,7 +41,7 @@
         "id": "book-003",
         "title": "Rust & Rhapsody",
         "description": "A historical novel following two musicians through a city in flux.",
-        "coverUrl": "https://example.com/covers/rust-rhapsody.jpg",
+        "coverUrl": "https://m.media-amazon.com/images/I/8180mOZ7H9L._AC_UL320_.jpg",
         "authors": [
             {
                 "id": "author-003",
@@ -60,7 +60,7 @@
         "id": "book-004",
         "title": "Practical Kubernetes Patterns",
         "description": "Hands-on patterns and best practices for building resilient Kubernetes apps.",
-        "coverUrl": "https://example.com/covers/practical-k8s-patterns.jpg",
+        "coverUrl": "https://m.media-amazon.com/images/I/81yrGVraEkL._AC_UY218_.jpg",
         "authors": [
             {
                 "id": "author-004",
@@ -175,25 +175,7 @@
         "isbn": 9780262538473,
         "publishedOn": "2017-01-10T00:00:00.000Z"
     },
-    {
-        "id": "book-010",
-        "title": "A Short History of Quiet Revolutions",
-        "description": "Essays tracing subtle cultural shifts that reshaped societies over decades.",
-        "coverUrl": "https://example.com/covers/quiet-revolutions.jpg",
-        "authors": [
-            {
-                "id": "author-011",
-                "fullname": "Margaret Kline",
-                "email": "margaret.kline@example.com"
-            }
-        ],
-        "type": {
-            "id": "type-07",
-            "name": "Non-Fiction"
-        },
-        "isbn": 9780674970891,
-        "publishedOn": "2012-04-22T00:00:00.000Z"
-    },
+    
     {
         "id": "book-011",
         "title": "The Paper Crane Directive",
