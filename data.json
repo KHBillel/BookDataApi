@@ -180,7 +180,7 @@
         "id": "book-011",
         "title": "The Paper Crane Directive",
         "description": "A spy novel centered on an unlikely intelligence trail and childhood origami.",
-        "coverUrl": "https://example.com/covers/paper-crane.jpg",
+        "coverUrl": "https://m.media-amazon.com/images/I/411T5kUKavL._SX342_SY445_FMwebp_.jpg",
         "authors": [
             {
                 "id": "author-012",
@@ -356,7 +356,7 @@
         "id": "book-020",
         "title": "Microhistories of Everyday Objects",
         "description": "Short investigations into the surprising history behind common items.",
-        "coverUrl": "https://example.com/covers/microhistories.jpg",
+        "coverUrl": "https://m.media-amazon.com/images/I/519Q8DLtwBL._SX342_SY445_FMwebp_.jpg",
         "authors": [
             {
                 "id": "author-011",
@@ -394,7 +394,7 @@
         "id": "book-022",
         "title": "Under Neon Skies",
         "description": "Cyberpunk noir at the edge of a metropolis where memory is a commodity.",
-        "coverUrl": "https://example.com/covers/under-neon-skies.jpg",
+        "coverUrl": "https://m.media-amazon.com/images/I/515KBLyGkML._SY445_SX342_FMwebp_.jpg",
         "authors": [
             {
                 "id": "author-002",
@@ -499,7 +499,7 @@
         "id": "book-027",
         "title": "Tiny Atlas of Quiet Places",
         "description": "A photographic and essay collection celebrating overlooked calm spots.",
-        "coverUrl": "https://example.com/covers/tiny-atlas.jpg",
+        "coverUrl": "https://m.media-amazon.com/images/I/816Xw7SL4KL._SY385_.jpg",
         "authors": [
             {
                 "id": "author-014",
@@ -561,7 +561,7 @@
         "id": "book-030",
         "title": "A Garden of Numbers",
         "description": "Poems and short pieces linking mathematics and nature in everyday observation.",
-        "coverUrl": "https://example.com/covers/garden-numbers.jpg",
+        "coverUrl": "https://m.media-amazon.com/images/I/71jTDBQ5M4L._SY342_.jpg",
         "authors": [
             {
                 "id": "author-014",
